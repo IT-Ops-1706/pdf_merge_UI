@@ -1,0 +1,23 @@
+{
+  "api_endpoints": {
+    "merge": {
+      "url": "http://127.0.0.1:8002",
+      "auth_token": "Bearer BabajiShivram@1706",
+      "description": "PDF Merge & Convert API"
+    },
+    "sign": {
+      "url": "http://127.0.0.1:8003",
+      "auth_token": "Bearer BabajiShivram@1706",
+      "description": "Digital Signing API"
+    },
+    "print": {
+      "url": "http://127.0.0.1:8001",
+      "auth_token": "Bearer BabajiShivram@1706",
+      "description": "PDF Printing API (Flatten Signatures)"
+    }
+  },
+  "main_backend": {
+    "host": "127.0.0.1",
+    "port": 4000
+  }
+}
